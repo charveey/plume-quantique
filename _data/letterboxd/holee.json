@@ -1,5 +1,17 @@
 [
   {
+    "filmTitle": "Lemonade Mouth",
+    "filmYear": 2011,
+    "watchedDate": "2026-11-30",
+    "rating": 5.0,
+    "starRating": "★★★★★",
+    "rewatch": true,
+    "tmdbId": 65218,
+    "link": "https://letterboxd.com/ivorianpsycho/film/lemonade-mouth/",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/1/0/1610-lemonade-mouth-0-600-0-900-crop.jpg?v=b30e14822e",
+    "review": ""
+  },
+  {
     "filmTitle": "Underwater",
     "filmYear": 2020,
     "watchedDate": "2026-11-07",
