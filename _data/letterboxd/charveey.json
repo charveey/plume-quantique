@@ -1,5 +1,17 @@
 [
   {
+    "filmTitle": "The Woman with the Knife",
+    "filmYear": 1969,
+    "watchedDate": "2026-12-03",
+    "rating": 3.5,
+    "starRating": "★★★½",
+    "rewatch": true,
+    "tmdbId": 611775,
+    "link": "https://letterboxd.com/charveey/film/the-woman-with-the-knife/1/",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/5/3/8/8/0/9/538809-the-woman-with-the-knife-0-600-0-900-crop.jpg?v=01be985b5c",
+    "review": ""
+  },
+  {
     "filmTitle": "Dancing in the Dust",
     "filmYear": 1989,
     "watchedDate": "2026-11-26",
