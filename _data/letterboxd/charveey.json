@@ -1,5 +1,17 @@
 [
   {
+    "filmTitle": "Dune: Part Three",
+    "filmYear": 2026,
+    "watchedDate": "2026-12-16",
+    "rating": 4.5,
+    "starRating": "★★★★½",
+    "rewatch": false,
+    "tmdbId": 1170608,
+    "link": "https://letterboxd.com/charveey/film/dune-part-three/",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+    "review": ""
+  },
+  {
     "filmTitle": "In the Name of Christ",
     "filmYear": 1993,
     "watchedDate": "2026-12-06",
